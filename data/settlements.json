@@ -1,0 +1,1592 @@
+[
+  {
+    "provider_transaction_id": "TXN-FN9XUY41IBLJ",
+    "settlement_amount": 4126.79,
+    "settlement_date": "2025-01-15",
+    "currency": "MXN",
+    "fees_deducted": 115.02,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-WNNHJ7XVG0",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-4VE92MPNSM43",
+    "settlement_amount": 70105.1,
+    "settlement_date": "2025-01-12",
+    "currency": "COP",
+    "fees_deducted": 738.18,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-LY8OZCYWD1",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-PUEVJLZFFLB7",
+    "settlement_amount": 1620.39,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 33.06,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-V18KGYGGSN",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-EYRVXOIEVES6",
+    "settlement_amount": 6466.52,
+    "settlement_date": "2025-01-23",
+    "currency": "MXN",
+    "fees_deducted": 187.97,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-ISKFFV3XOL",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-FLSEHUDS3QSQ",
+    "settlement_amount": 11182.38,
+    "settlement_date": "2025-01-17",
+    "currency": "MXN",
+    "fees_deducted": 163.24,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-5CQZCUCTSU",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-04B7P47B42G0",
+    "settlement_amount": 1918.08,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 51.01,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-5RX1KKC1XI",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-D9TKG1F8YC8G",
+    "settlement_amount": 671.88,
+    "settlement_date": "2025-01-21",
+    "currency": "BRL",
+    "fees_deducted": 19.65,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-OIOT860X5Z",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-IVWPVS7HZIOY",
+    "settlement_amount": 7384.37,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 208.1,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-4F8CGVYIE6",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-Y207MERBYEAW",
+    "settlement_amount": 1829360.25,
+    "settlement_date": "2025-01-17",
+    "currency": "COP",
+    "fees_deducted": 27706.1,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-F8TSXK6819",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-I4O6Q0USWOVC",
+    "settlement_amount": 752605.26,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 12418.9,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-0LH9P89FKB",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-YL2LD05NHQR6",
+    "settlement_amount": 1458976.91,
+    "settlement_date": "2025-01-13",
+    "currency": "COP",
+    "fees_deducted": 27048.52,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-7G2RE6ZVLH",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-X1Q8F6JNG7L4",
+    "settlement_amount": 1500042.43,
+    "settlement_date": "2025-01-17",
+    "currency": "COP",
+    "fees_deducted": 21594.61,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-3C71UD2ZDL",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-R2H2P39YL9UE",
+    "settlement_amount": 2072.53,
+    "settlement_date": "2025-01-11",
+    "currency": "BRL",
+    "fees_deducted": 40.32,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-EGBL2QGV3D",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-1G7IRDLK9EN7",
+    "settlement_amount": 5186.18,
+    "settlement_date": "2025-01-17",
+    "currency": "MXN",
+    "fees_deducted": 122.92,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-HK403UXH9A",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-WRDMLY4LYK83",
+    "settlement_amount": 2819.68,
+    "settlement_date": "2025-01-21",
+    "currency": "BRL",
+    "fees_deducted": 34.16,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-9YJB1QX6GV",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-2K38P6FVDHR5",
+    "settlement_amount": 1666414.43,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 44117.63,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-NNKM95D0P9",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-B66H3REM5PUU",
+    "settlement_amount": 461704.45,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 9064.14,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-DPEHCYOU25",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-N3BZT9D31K9Q",
+    "settlement_amount": 4127.68,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 67.63,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-TGQ01TEE13",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-WKCS4KEK4AEG",
+    "settlement_amount": 87593.75,
+    "settlement_date": "2025-01-19",
+    "currency": "COP",
+    "fees_deducted": 2352.21,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-700UCRGB93",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-FTAXP0WFOY4D",
+    "settlement_amount": 158605.94,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 1634.1,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-N0DL5E11E9",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-82853UY8U118",
+    "settlement_amount": 2839.44,
+    "settlement_date": "2025-01-18",
+    "currency": "BRL",
+    "fees_deducted": 51.52,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-JVH7UJODCK",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-UZPEAL2W37D4",
+    "settlement_amount": 10312.6,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 272.1,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-S43C5BA75U",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-TT0IAAKYTT3I",
+    "settlement_amount": 2923.85,
+    "settlement_date": "2025-01-17",
+    "currency": "BRL",
+    "fees_deducted": 54.93,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-N56NYXTXMG",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-8XG8Y72IVGLY",
+    "settlement_amount": 10924.04,
+    "settlement_date": "2025-01-14",
+    "currency": "MXN",
+    "fees_deducted": 209.68,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-8N7ODKEF82",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-B1R8VNRPJY93",
+    "settlement_amount": 1556432.49,
+    "settlement_date": "2025-01-17",
+    "currency": "COP",
+    "fees_deducted": 30182.21,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-FKXWEXKG6X",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-PWY55P1V3ZO7",
+    "settlement_amount": 3410.45,
+    "settlement_date": "2025-01-14",
+    "currency": "MXN",
+    "fees_deducted": 61.02,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-O878IYHHG8",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-5L8A78E9RIVH",
+    "settlement_amount": 1431754.58,
+    "settlement_date": "2025-01-12",
+    "currency": "COP",
+    "fees_deducted": 22923.15,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-GJYV5G10UR",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-O1LQSRNKZCRN",
+    "settlement_amount": 2710.09,
+    "settlement_date": "2025-01-12",
+    "currency": "BRL",
+    "fees_deducted": 53.73,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-4RZGYD49PS",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-2INK4FK8WFTG",
+    "settlement_amount": 1720.94,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 27.81,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-X2RXTTQU6L",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-ZKUT6OM1FB8C",
+    "settlement_amount": 558771.89,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 13660.77,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-K791ZYRRU7",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-Z4EVLDQLOVYV",
+    "settlement_amount": 1063.9,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 20.39,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-HYP9UMYGY0",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-R9KMP6J37SPF",
+    "settlement_amount": 550.5,
+    "settlement_date": "2025-01-13",
+    "currency": "BRL",
+    "fees_deducted": 12.24,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-GRMQDZPJL9",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-5PGBA9IN2XR8",
+    "settlement_amount": 1299886.02,
+    "settlement_date": "2025-01-12",
+    "currency": "COP",
+    "fees_deducted": 29119.52,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-KHT8XKODYR",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-9LN1P0VUH17J",
+    "settlement_amount": 1298513.57,
+    "settlement_date": "2025-01-21",
+    "currency": "COP",
+    "fees_deducted": 38666.29,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-5GGOMF9PML",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-JSSZWD0W9RY7",
+    "settlement_amount": 1808459.61,
+    "settlement_date": "2025-01-21",
+    "currency": "COP",
+    "fees_deducted": 55870.43,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-DKNNCPTKEZ",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-AJ1G1R1DWWO8",
+    "settlement_amount": 6018.97,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 177.99,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-U6QLZ2RWGW",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-5IPI7866PB90",
+    "settlement_amount": 1708.75,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 38.27,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-TIOS5HRQAP",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-HL88KZRUIN3O",
+    "settlement_amount": 659167.8,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 18622.29,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-W2LM349EL8",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-NI92IRMUQ9E5",
+    "settlement_amount": 1882406.38,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 53364.87,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-9YZTKKFZZG",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-NS6G298CQK4L",
+    "settlement_amount": 1841284.95,
+    "settlement_date": "2025-01-17",
+    "currency": "COP",
+    "fees_deducted": 22412.0,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-4T60PLOZJC",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-RDHW9RE2Q6JX",
+    "settlement_amount": 1933.2,
+    "settlement_date": "2025-01-19",
+    "currency": "BRL",
+    "fees_deducted": 58.78,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-KDOTRBAD3W",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-BY9IPA2VOI8U",
+    "settlement_amount": 1169.67,
+    "settlement_date": "2025-01-14",
+    "currency": "BRL",
+    "fees_deducted": 16.03,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-87F00TERKM",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-5MN32U1IQ2BA",
+    "settlement_amount": 265.62,
+    "settlement_date": "2025-01-18",
+    "currency": "MXN",
+    "fees_deducted": 4.17,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-HYM2ZBPPFO",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-9IQIUXDQ59OH",
+    "settlement_amount": 10905.47,
+    "settlement_date": "2025-01-17",
+    "currency": "MXN",
+    "fees_deducted": 316.53,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-NPHH30GG2B",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-QUPXBFEJ2XG4",
+    "settlement_amount": 412956.03,
+    "settlement_date": "2025-01-16",
+    "currency": "COP",
+    "fees_deducted": 10088.89,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-O3XJVOEGI3",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-XRG2GZR7TXCB",
+    "settlement_amount": 1243.93,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 26.28,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-FLN4RXYJ38",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-4SJ6BW3BME9F",
+    "settlement_amount": 13601.93,
+    "settlement_date": "2025-01-22",
+    "currency": "MXN",
+    "fees_deducted": 381.23,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-D5J60FKHMY",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-THSJR0FZAUXB",
+    "settlement_amount": 894.03,
+    "settlement_date": "2025-01-14",
+    "currency": "MXN",
+    "fees_deducted": 18.59,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-8753AYEQAH",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-Y0IFZNBQH7M3",
+    "settlement_amount": 2193.44,
+    "settlement_date": "2025-01-18",
+    "currency": "BRL",
+    "fees_deducted": 62.51,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-7IF2GOG72O",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-0UKOEFUKPV8L",
+    "settlement_amount": 697.04,
+    "settlement_date": "2025-01-22",
+    "currency": "BRL",
+    "fees_deducted": 11.33,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-8JLTCBW6AT",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-8E8LD4D6AF58",
+    "settlement_amount": 5667.53,
+    "settlement_date": "2025-01-17",
+    "currency": "MXN",
+    "fees_deducted": 138.74,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-4OLR6N92XF",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-QTOAMDVLNKND",
+    "settlement_amount": 1406956.79,
+    "settlement_date": "2025-01-16",
+    "currency": "COP",
+    "fees_deducted": 22163.98,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-W0LDALMJEG",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-K2O7FHS32UY8",
+    "settlement_amount": 963.29,
+    "settlement_date": "2025-01-17",
+    "currency": "BRL",
+    "fees_deducted": 24.85,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-L42JZNTMFE",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "ORPHAN-LUGHT7EHMGOL",
+    "settlement_amount": 1249.2,
+    "settlement_date": "2025-01-13",
+    "currency": "BRL",
+    "fees_deducted": 15.37,
+    "provider_name": "PagSeguro",
+    "order_reference": null,
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-MWI9S3W563BT",
+    "settlement_amount": 570.37,
+    "settlement_date": "2025-01-19",
+    "currency": "BRL",
+    "fees_deducted": 13.29,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-SQ7AITMOFM",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-HIWFD7YXW1TB",
+    "settlement_amount": 5303.76,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 63.96,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-6J8Y6RH05H",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-ZEOQGVZHQJY6",
+    "settlement_amount": 845217.45,
+    "settlement_date": "2025-01-22",
+    "currency": "COP",
+    "fees_deducted": 11257.67,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-WBSF3Q0E27",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-GVNYRUIWQY6Q",
+    "settlement_amount": 2518.67,
+    "settlement_date": "2025-01-14",
+    "currency": "MXN",
+    "fees_deducted": 60.17,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-KBLCMPIOYG",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-E9O2M71HSSBE",
+    "settlement_amount": 1087.86,
+    "settlement_date": "2025-01-17",
+    "currency": "BRL",
+    "fees_deducted": 28.97,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-OUHTCS1K9Y",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-MW2TND6R30OJ",
+    "settlement_amount": 1618186.23,
+    "settlement_date": "2025-01-20",
+    "currency": "COP",
+    "fees_deducted": 18659.37,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-4L1VZNQDXA",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-8Y2DEG3ZGARF",
+    "settlement_amount": 293.83,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 4.41,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-XQOX00K3WY",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-WD1XMXB9YO18",
+    "settlement_amount": 1930485.4,
+    "settlement_date": "2025-01-16",
+    "currency": "COP",
+    "fees_deducted": 51101.82,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-ROS7YT2M6T",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-4FGWJEYUB19T",
+    "settlement_amount": 2146.21,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 60.26,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-BUOTDH00H6",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-4COWGZRIXA11",
+    "settlement_amount": 1541.35,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 19.54,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-WM31YIHAIR",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-GYSM8T2SA5BN",
+    "settlement_amount": 140897.83,
+    "settlement_date": "2025-01-21",
+    "currency": "COP",
+    "fees_deducted": 3460.33,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-4RTWUZKAMU",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-4JSE17QUAMI0",
+    "settlement_amount": 1024.41,
+    "settlement_date": "2025-01-17",
+    "currency": "BRL",
+    "fees_deducted": 17.5,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-WA6TJ3KPS0",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-2SCEJCY127H6",
+    "settlement_amount": 3430.28,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 45.68,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-EECY2C11BD",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-OJUV0GYUBMXN",
+    "settlement_amount": 14640.26,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 262.64,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-I6UU13I59S",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-WVFGYW6ZBNZ8",
+    "settlement_amount": 2893.43,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 67.45,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-9FK2ST0SX5",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-XCDYK0X65MUF",
+    "settlement_amount": 755.52,
+    "settlement_date": "2025-01-13",
+    "currency": "BRL",
+    "fees_deducted": 10.28,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-PPSFNKOMV2",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-WRDMLY4LYK83",
+    "settlement_amount": 2819.68,
+    "settlement_date": "2025-01-23",
+    "currency": "BRL",
+    "fees_deducted": 34.16,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-9YJB1QX6GV",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-TEIYZCOTOHP6",
+    "settlement_amount": 3890.61,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 71.34,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-IW1SWJCKJL",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-ORIQ8HKE226P",
+    "settlement_amount": 1909433.71,
+    "settlement_date": "2025-01-12",
+    "currency": "COP",
+    "fees_deducted": 58131.45,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-W4UOV51ZLB",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-3ODSX4NXVKDC",
+    "settlement_amount": 765.74,
+    "settlement_date": "2025-01-11",
+    "currency": "BRL",
+    "fees_deducted": 13.86,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-2K8XPNMJQY",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-XXVA2IEUC1HH",
+    "settlement_amount": 1671110.73,
+    "settlement_date": "2025-01-20",
+    "currency": "COP",
+    "fees_deducted": 42680.65,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-DYT9MOGE4Q",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-NY181ACJBC2S",
+    "settlement_amount": 978869.22,
+    "settlement_date": "2025-01-13",
+    "currency": "COP",
+    "fees_deducted": 21008.47,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-ERVT997E4U",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-BC2NNUVY8N1U",
+    "settlement_amount": 1926769.77,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 33684.24,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-8CWN2Y8FV2",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-0UKOEFUKPV8L",
+    "settlement_amount": 697.04,
+    "settlement_date": "2025-01-21",
+    "currency": "BRL",
+    "fees_deducted": 11.33,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-8JLTCBW6AT",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-9GIL0MVZMUF8",
+    "settlement_amount": 3729.3,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 63.77,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-IT2018U9N7",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-L3X2JC2R07LP",
+    "settlement_amount": 202.3,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 3.07,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-877K71K4FP",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-J3SWEBNVG5VM",
+    "settlement_amount": 422.29,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 10.59,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-45BG34IQ7Z",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-I9HASEZ2NX1W",
+    "settlement_amount": 1570.43,
+    "settlement_date": "2025-01-23",
+    "currency": "BRL",
+    "fees_deducted": 16.2,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-PYE9R1F63A",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-45GDEJ31GYMD",
+    "settlement_amount": 1383702.57,
+    "settlement_date": "2025-01-13",
+    "currency": "COP",
+    "fees_deducted": 38273.97,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-UG0IT26YS4",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-C5TAO1CJFX5L",
+    "settlement_amount": 1903252.7,
+    "settlement_date": "2025-01-20",
+    "currency": "COP",
+    "fees_deducted": 28488.84,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-OGA0X7ZCGD",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-U4YTN02YC0MD",
+    "settlement_amount": 1287294.02,
+    "settlement_date": "2025-01-20",
+    "currency": "COP",
+    "fees_deducted": 35762.28,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-G4AHF337KU",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-HVE8DVN1X2GD",
+    "settlement_amount": 6085.17,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 142.44,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-SYM0JBWCV6",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-FKJ4YK1B3D50",
+    "settlement_amount": 2219.39,
+    "settlement_date": "2025-01-19",
+    "currency": "BRL",
+    "fees_deducted": 31.78,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-4K43SAFYH1",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-G8PJVRN8LPY8",
+    "settlement_amount": 2602.08,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 55.08,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-IE3LVO0IPF",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-RZTPLC6PRR7M",
+    "settlement_amount": 12391.98,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 352.4,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-0VTKRRVWY3",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-K4CIJ2V2HEIF",
+    "settlement_amount": 1862.14,
+    "settlement_date": "2025-01-15",
+    "currency": "BRL",
+    "fees_deducted": 25.64,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-JCITFOYQBK",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-BWIKOTCKEH5S",
+    "settlement_amount": 2571.35,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 31.69,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-U3OBYGHGK5",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-R3VRHXQPVA5K",
+    "settlement_amount": 932.76,
+    "settlement_date": "2025-01-11",
+    "currency": "BRL",
+    "fees_deducted": 12.18,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-08KG68A1AR",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-YZOYN6QICATV",
+    "settlement_amount": 2886.6,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 48.01,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-TEX8FSV871",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-WSZV83XPHX2K",
+    "settlement_amount": 175.4,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 3.43,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-DF7PCHCBN9",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-Z1N3IUZGPPOH",
+    "settlement_amount": 2590.29,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 29.84,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-WVJX8UIBRS",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-VBGR8W2MAIET",
+    "settlement_amount": 9609.94,
+    "settlement_date": "2025-01-14",
+    "currency": "MXN",
+    "fees_deducted": 201.22,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-5O31YHXSO7",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "ORPHAN-XNCHKV9DT94G",
+    "settlement_amount": 1055.14,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 28.5,
+    "provider_name": "Stripe_MX",
+    "order_reference": null,
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-5C34DXTAD1IO",
+    "settlement_amount": 1943.0,
+    "settlement_date": "2025-01-14",
+    "currency": "BRL",
+    "fees_deducted": 27.76,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-XC02DGTFGQ",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "ORPHAN-NIDP9MGYH523",
+    "settlement_amount": 11200.51,
+    "settlement_date": "2025-01-14",
+    "currency": "MXN",
+    "fees_deducted": 329.49,
+    "provider_name": "Stripe_MX",
+    "order_reference": null,
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-B94PDZP6LFEW",
+    "settlement_amount": 1326.23,
+    "settlement_date": "2025-01-15",
+    "currency": "BRL",
+    "fees_deducted": 35.15,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-NVQHW06XKX",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-JQ6FX7XJZ6US",
+    "settlement_amount": 2730.61,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 28.18,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-RF1HX6ZDCU",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-58HUXG2MYR06",
+    "settlement_amount": 11994.64,
+    "settlement_date": "2025-01-12",
+    "currency": "MXN",
+    "fees_deducted": 231.25,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-RWQMMU7JAE",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-BUGR6E7GA2IZ",
+    "settlement_amount": 1021.02,
+    "settlement_date": "2025-01-21",
+    "currency": "BRL",
+    "fees_deducted": 16.27,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-OIOT860X5Z",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-WWDXVUGW6M7B",
+    "settlement_amount": 4531.99,
+    "settlement_date": "2025-01-23",
+    "currency": "MXN",
+    "fees_deducted": 99.47,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-F7I8SKCH8J",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-RDXCK36H0W06",
+    "settlement_amount": 622975.51,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 17189.76,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-2ZXJMYLRQ1",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-E4PA8HYEXF7J",
+    "settlement_amount": 1616363.04,
+    "settlement_date": "2025-01-18",
+    "currency": "COP",
+    "fees_deducted": 43757.32,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-MUURMYBD2Q",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-1EEURXHW0IC1",
+    "settlement_amount": 999208.97,
+    "settlement_date": "2025-01-24",
+    "currency": "COP",
+    "fees_deducted": 20155.14,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-HKOECUBODS",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-K2PTHOWQ1GAZ",
+    "settlement_amount": 1451937.6,
+    "settlement_date": "2025-01-16",
+    "currency": "COP",
+    "fees_deducted": 38980.69,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-D4DMC2RH2X",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-JONOU9IY4X41",
+    "settlement_amount": 52363.92,
+    "settlement_date": "2025-01-23",
+    "currency": "COP",
+    "fees_deducted": 1578.42,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-3Y36DDFGS3",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-1EKTYR1K12V2",
+    "settlement_amount": 1901.25,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 28.92,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-T6RIDLOFAS",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-TK1ZWUHYWM7S",
+    "settlement_amount": 1375.27,
+    "settlement_date": "2025-01-12",
+    "currency": "BRL",
+    "fees_deducted": 32.1,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-EZG5WZAWNY",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-JIDKNWI5FLUL",
+    "settlement_amount": 1191418.76,
+    "settlement_date": "2025-01-16",
+    "currency": "COP",
+    "fees_deducted": 29768.56,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-LZ049ENULQ",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-8S2ZGE2J51B3",
+    "settlement_amount": 1360.36,
+    "settlement_date": "2025-01-15",
+    "currency": "MXN",
+    "fees_deducted": 24.21,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-PQVL00EZZF",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-IA5U6HC36KOF",
+    "settlement_amount": 1099.97,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 16.38,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-2ATQYYV37D",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-2EZC7FOV2YGN",
+    "settlement_amount": 1739913.69,
+    "settlement_date": "2025-01-21",
+    "currency": "COP",
+    "fees_deducted": 19467.87,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-D3GO8JN42X",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "ORPHAN-Z6TPBWSXXDYP",
+    "settlement_amount": 1320.6,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 18.15,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": null,
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-7ANQJLUUJMIY",
+    "settlement_amount": 1336144.71,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 19169.55,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-GVWOPLOD9R",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-BDPDXUJJCSEX",
+    "settlement_amount": 6522.23,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 94.37,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-6RFE64SKBC",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-SGIOTIRZQAKO",
+    "settlement_amount": 1318336.77,
+    "settlement_date": "2025-01-22",
+    "currency": "COP",
+    "fees_deducted": 24676.4,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-MRLRMJKV5U",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-LQM5K8P4Q0B8",
+    "settlement_amount": 1790636.35,
+    "settlement_date": "2025-01-15",
+    "currency": "COP",
+    "fees_deducted": 50056.06,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-9T6VXDP5GJ",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-LL7V5F1BCPPV",
+    "settlement_amount": 370190.59,
+    "settlement_date": "2025-01-19",
+    "currency": "COP",
+    "fees_deducted": 8992.42,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-FXC08DTNQF",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-RQ8STZQBFU7E",
+    "settlement_amount": 694471.56,
+    "settlement_date": "2025-01-13",
+    "currency": "COP",
+    "fees_deducted": 11681.33,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-DPEHCYOU25",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-5BXJ2POP8MGY",
+    "settlement_amount": 413029.09,
+    "settlement_date": "2025-01-13",
+    "currency": "COP",
+    "fees_deducted": 6121.08,
+    "provider_name": "PayU_CO",
+    "order_reference": "ORD-25LLO3RBXK",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-NFXJ4PNJY1O2",
+    "settlement_amount": 12915.9,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 247.92,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-OGZ2UEAXYL",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-N3EH81A4RKGJ",
+    "settlement_amount": 7529.95,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 128.91,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-GEHN0Z1R5F",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-AYM0WBGLMY62",
+    "settlement_amount": 6150.77,
+    "settlement_date": "2025-01-24",
+    "currency": "MXN",
+    "fees_deducted": 118.44,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-MUWAHK2LSL",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-LNQBU4KZREZR",
+    "settlement_amount": 1314408.13,
+    "settlement_date": "2025-01-18",
+    "currency": "COP",
+    "fees_deducted": 16536.47,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-RJM4T8BP6N",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-C7HR6C2CU7ON",
+    "settlement_amount": 3032.87,
+    "settlement_date": "2025-01-13",
+    "currency": "MXN",
+    "fees_deducted": 78.11,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-RDU4XSZJNV",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-LPQW2VMCQBNK",
+    "settlement_amount": 2774.66,
+    "settlement_date": "2025-01-16",
+    "currency": "BRL",
+    "fees_deducted": 80.68,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-WQUUY5X9L8",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-J11YEDWB2BNE",
+    "settlement_amount": 11367.28,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 329.56,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-960361I2HG",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-XF7KZORQQFGV",
+    "settlement_amount": 114.14,
+    "settlement_date": "2025-01-19",
+    "currency": "BRL",
+    "fees_deducted": 1.6,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-W2ZLAOI4E8",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-JZ0IFRML29Q2",
+    "settlement_amount": 3696.0,
+    "settlement_date": "2025-01-15",
+    "currency": "MXN",
+    "fees_deducted": 69.85,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-WWJWGABTGD",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-MALQ5U6JZV9N",
+    "settlement_amount": 1530.09,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 20.43,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-MMMXIXV6CK",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-HQMABSI9NB74",
+    "settlement_amount": 8200.5,
+    "settlement_date": "2025-01-19",
+    "currency": "MXN",
+    "fees_deducted": 162.16,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-D44K1J6FP8",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-EL5015OOP767",
+    "settlement_amount": 10317.06,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 289.47,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-SE99F77LU8",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "ORPHAN-6L01WCNKFHB7",
+    "settlement_amount": 704.75,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 16.09,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": null,
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-YOJTPK2NLT8D",
+    "settlement_amount": 12278.89,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 364.42,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-BJ3BQRR87I",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-HP87WXE6SYLZ",
+    "settlement_amount": 1922516.26,
+    "settlement_date": "2025-01-18",
+    "currency": "COP",
+    "fees_deducted": 46270.72,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-E6GBPS3Y70",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "ORPHAN-I8F34GADKTOC",
+    "settlement_amount": 151857.17,
+    "settlement_date": "2025-01-21",
+    "currency": "COP",
+    "fees_deducted": 3252.43,
+    "provider_name": "PayU_CO",
+    "order_reference": null,
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-W1DAKRM8J5EC",
+    "settlement_amount": 2910.93,
+    "settlement_date": "2025-01-24",
+    "currency": "BRL",
+    "fees_deducted": 31.19,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-3KMKZEBBK7",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-68NTK63N2QB6",
+    "settlement_amount": 2441.22,
+    "settlement_date": "2025-01-21",
+    "currency": "BRL",
+    "fees_deducted": 35.13,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-9AYQ6WW8YL",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-ZEFLI4OFWWNC",
+    "settlement_amount": 1691.62,
+    "settlement_date": "2025-01-18",
+    "currency": "BRL",
+    "fees_deducted": 39.4,
+    "provider_name": "MercadoPago_BR",
+    "order_reference": "ORD-8S63E1OCJX",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-I4O6Q0USWOVC",
+    "settlement_amount": 752605.26,
+    "settlement_date": "2025-01-12",
+    "currency": "COP",
+    "fees_deducted": 12418.9,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-0LH9P89FKB",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-T1YJFE8UDTTJ",
+    "settlement_amount": 995.42,
+    "settlement_date": "2025-01-23",
+    "currency": "BRL",
+    "fees_deducted": 24.45,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-6D10A1WHHK",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-DKBPVWZOPHGF",
+    "settlement_amount": 1157622.07,
+    "settlement_date": "2025-01-20",
+    "currency": "COP",
+    "fees_deducted": 16177.35,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-WS44C68AU9",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-D270STLPQ2WG",
+    "settlement_amount": 1542223.0,
+    "settlement_date": "2025-01-19",
+    "currency": "COP",
+    "fees_deducted": 30631.6,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-SMDZQCBZAM",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-1IJIYS2N75BX",
+    "settlement_amount": 10133.04,
+    "settlement_date": "2025-01-16",
+    "currency": "MXN",
+    "fees_deducted": 160.97,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-1FFUU5F07B",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "ORPHAN-YLW5L4RMVVNX",
+    "settlement_amount": 1983.19,
+    "settlement_date": "2025-01-19",
+    "currency": "BRL",
+    "fees_deducted": 60.17,
+    "provider_name": "Stripe_BR",
+    "order_reference": null,
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-OX8FK2076VMD",
+    "settlement_amount": 1472798.11,
+    "settlement_date": "2025-01-16",
+    "currency": "COP",
+    "fees_deducted": 19925.88,
+    "provider_name": "Wompi",
+    "order_reference": "ORD-TVDJI1OAHN",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-2FTGI88TB38W",
+    "settlement_amount": 1047.84,
+    "settlement_date": "2025-01-21",
+    "currency": "BRL",
+    "fees_deducted": 14.72,
+    "provider_name": "Stripe_BR",
+    "order_reference": "ORD-8JLTCBW6AT",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-RR6Z3DXB3N27",
+    "settlement_amount": 2383.91,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 42.09,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-J6IJKUUHCL",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-32HOG585I87X",
+    "settlement_amount": 14219.26,
+    "settlement_date": "2025-01-23",
+    "currency": "MXN",
+    "fees_deducted": 328.74,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-314Y2LR0JY",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-0J36TCFKJNAW",
+    "settlement_amount": 1351473.03,
+    "settlement_date": "2025-01-16",
+    "currency": "COP",
+    "fees_deducted": 33241.93,
+    "provider_name": "MercadoPago_CO",
+    "order_reference": "ORD-ME6RPKZGGM",
+    "country": "CO"
+  },
+  {
+    "provider_transaction_id": "TXN-LOEAZC0B4MSK",
+    "settlement_amount": 10596.89,
+    "settlement_date": "2025-01-13",
+    "currency": "MXN",
+    "fees_deducted": 184.45,
+    "provider_name": "Conekta",
+    "order_reference": "ORD-BCGJC36OQO",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-6YRIADDUR82C",
+    "settlement_amount": 851.45,
+    "settlement_date": "2025-01-20",
+    "currency": "BRL",
+    "fees_deducted": 18.19,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-2RV239MOFT",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-1G983EP9P9W4",
+    "settlement_amount": 2594.89,
+    "settlement_date": "2025-01-21",
+    "currency": "BRL",
+    "fees_deducted": 53.62,
+    "provider_name": "PagSeguro",
+    "order_reference": "ORD-RC6ZS62YWE",
+    "country": "BR"
+  },
+  {
+    "provider_transaction_id": "TXN-BA5MF36BCPWE",
+    "settlement_amount": 4217.72,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 90.89,
+    "provider_name": "Stripe_MX",
+    "order_reference": "ORD-0YEHVDO9KH",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-MGPP1NOQU9Y3",
+    "settlement_amount": 4736.85,
+    "settlement_date": "2025-01-21",
+    "currency": "MXN",
+    "fees_deducted": 66.35,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-AYNDN5GJJ8",
+    "country": "MX"
+  },
+  {
+    "provider_transaction_id": "TXN-6QNYY95G5DOG",
+    "settlement_amount": 13296.52,
+    "settlement_date": "2025-01-20",
+    "currency": "MXN",
+    "fees_deducted": 182.68,
+    "provider_name": "MercadoPago_MX",
+    "order_reference": "ORD-SPBNQS3QT3",
+    "country": "MX"
+  }
+]
